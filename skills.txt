@@ -1,0 +1,22 @@
+Python
+Java
+SQL
+AWS
+GCP
+Docker
+Kubernetes
+Machine Learning
+Deep Learning
+NLP
+Pandas
+NumPy
+Spark
+Airflow
+React
+JavaScript
+TypeScript
+Tableau
+ETL
+Communication
+Leadership
+Project Management
